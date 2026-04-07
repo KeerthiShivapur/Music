@@ -1,0 +1,9 @@
+numpy
+pandas
+librosa
+scikit-learn
+joblib
+streamlit
+soundfile
+matplotlib
+seaborn
